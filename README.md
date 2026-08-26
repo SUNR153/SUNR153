@@ -30,13 +30,6 @@ Full-stack разработчик · Django / React / Flutter
 
 </div>
 
-### 📊 Статистика
+### 📌 Закреплённые проекты
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=SUNR153&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SUNR153&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=SUNR153&theme=tokyonight&hide_border=true" />
-
-</div>
+Смотри выше — CareerHub, room_time, car_rental, invictus, InVisionU, blog_april
