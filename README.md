@@ -1,20 +1,20 @@
 <div align="center">
 
-# Привет, я Зарип 👋
+# Hi, I'm Zarip 👋
 
-Full-stack разработчик · Django / React / Flutter
+Full-stack developer · Django / React / Flutter
 
 </div>
 
 ---
 
-### 🚀 Над чем я работаю
+### 🚀 What I'm working on
 
-- **[CareerHub](https://github.com/SUNR153/CareerHub)** — платформа с отдельными backend/frontend/AI сервисами
-- **[room_time](https://github.com/SUNR153/room_time)** — бронирование помещений в реальном времени (Django Channels + Redis)
-- **[car_rental](https://github.com/SUNR153/car_rental)** — платформа аренды авто, мультиязычная (EN/RU/KK)
+- **[CareerHub](https://github.com/SUNR153/CareerHub)** — a platform split into separate backend/frontend/AI services
+- **[room_time](https://github.com/SUNR153/room_time)** — real-time room booking (Django Channels + Redis)
+- **[car_rental](https://github.com/SUNR153/car_rental)** — car rental platform, multilingual (EN/RU/KK)
 
-### 🛠 Стек
+### 🛠 Tech Stack
 
 <div align="center">
 
@@ -30,6 +30,6 @@ Full-stack разработчик · Django / React / Flutter
 
 </div>
 
-### 📌 Закреплённые проекты
+### 📌 Pinned projects
 
-Смотри выше — CareerHub, room_time, car_rental, invictus, InVisionU, blog_april
+See below — CareerHub, room_time, car_rental, invictus, InVisionU, blog_april
