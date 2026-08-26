@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Zarip 👋
+# Hi, I'm Sunrise👋
 
 Full-stack developer · Django / React / Flutter
 
