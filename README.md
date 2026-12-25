@@ -32,4 +32,4 @@ Full-stack developer · Django / React / Flutter
 
 ### 📌 Pinned projects
 
-See below — CareerHub, room_time, car_rental, invictus, InVisionU, blog_april
+See below — CareerHub, room_time, car_rental, voicebot, InVisionU, blog_april
